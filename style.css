@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Banniere{
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    margin-left: 12px;
+    margin-right: 13px;
+    color: white;
+    height: 15vh;
+    text-align: center;
+    padding-top: 15px;
+}
+.Banniere h1{
+    letter-spacing: 4px;
+    text-shadow: 1px 1px 2px black,0 0 10px blue;
+    height: 10vh;
+    width: 230px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0);
+    padding-top: 12px;
+    text-align: center;
+}
+.Banniere h1::first-letter{
+    text-transform: uppercase;
+}
+.presentation{
+    display: flex;
+    justify-content: center;
+    padding: 33px;
+    gap: 33px;
+}
+.presentation{
+    background-color: beige;
+    border-bottom: solid coral;
+}
+.presentation :hover{
+    background-color: coral;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    background-color: brown;
+    color: white;
+    height: 25vh;
+    text-shadow:1px 1px 2px black,0 0 10px blue;
+}
+.localisation{
+    height: 27vh;
+    background-color: coral;
+    color: yellowgreen;
+    width: 75%;
+    margin: auto;
+    border-top-left-radius: 120px;
+    border-bottom-right-radius:120px ;
+    word-spacing: 300px;
+    margin-top: 33px;
+    padding: 20px;
+}
+#num{
+    width: 600px;
+    margin: auto;
+    margin-bottom: 40px;
+    word-spacing: 100px;
+}
+#add{
+    width: 600px;
+    margin: auto;
+    word-spacing: 100px;
+}
